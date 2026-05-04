@@ -6,10 +6,10 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'UrbanGIS'
-copyright = '2026, Kamyar Hasanzadeh'
+project = 'UrbanAnalytics'
+copyright = '2027, Kamyar Hasanzadeh'
 author = 'Kamyar Hasanzadeh'
-release = '2026'
+release = '2027'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -25,8 +25,8 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 html_last_updated_fmt = "%d %B %Y"
-html_logo = "static/logo/urbanGIS.png"
-html_short_title = "UrbanGIS"
+html_logo = "static/logo/urban-lytics.png"
+html_short_title = "UrbanAnalytics"
 html_title = ""
 
 html_theme = "sphinx_book_theme"
