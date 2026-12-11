@@ -1,41 +1,31 @@
-.. CartoGIS documentation master file, created by
-   sphinx-quickstart on Thu Dec 14 06:24:35 2023.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
+:html_theme.sidebar_secondary.remove:
+:html_theme.sidebar_primary.remove:
 
-Urban Analytics and Spatial Statistics
-=====================================
+.. raw:: html
 
-This is an advanced MOOC in GIS that will be released in Winter 2027. It is part of the Master’s Programme in Geography at the University of Helsinki and is being developed in collaboration with `Geoportti Research Infrastructure <https://www.geoportti.fi/>`_.
+   <div class="ua-hero">
+     <p class="ua-kicker">University of Helsinki · Master's Programme in Geography</p>
+     <h1>Urban Analytics and Spatial Statistics</h1>
+     <p class="ua-lead">An advanced, open course on analysing cities with Python, spatial statistics and AI-assisted workflows.</p>
+     <p class="ua-badge">Opening March 2027</p>
+   </div>
 
-More information will be added here later. The course is currently under development at the University of Helsinki.
+   <div class="ua-body">
+     <p>This website is currently under construction. The full course materials, weekly lessons and
+     exercises will be published here in <strong>March 2027</strong>.</p>
 
+     <h2>About the course</h2>
+     <p><strong>Urban Analytics and Spatial Statistics</strong> is an advanced GIS course taught at the
+     <a href="https://www.helsinki.fi/">University of Helsinki</a> as part of the Master's Programme in Geography.
+     It covers the analysis of urban data with Python, spatial statistics and AI-assisted workflows.</p>
+     <p>The course is part of the <a href="https://www.geoportti.fi/">Geoportti Research Infrastructure</a>,
+     the Finnish national service for geospatial research data, tools and training, and is developed in
+     collaboration with it. Course materials are openly available, so anyone interested in urban analytics
+     is welcome to follow along.</p>
 
-.. .. toctree::
-..    :maxdepth: 2
-..    :caption: Course information
+     <h2>Contact</h2>
+     <p>Course lead: Kamyar Hasanzadeh, University of Helsinki.</p>
+   </div>
 
-..    course-info/general-info.ipynb
-..    course-info/course-env.ipynb
-..    course-info/grading.ipynb
-..    course-info/learning-goal.rst
-..    course-info/install-python.ipynb
-..    course-info/python-gis-env.ipynb
-..    course-info/ai-tools.ipynb
-..    course-info/resources.ipynb
-..    course-info/license.ipynb
-
-
-
-
-
-
-
-
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`modindex`
-* :ref:`search`
+.. toctree::
+   :hidden:

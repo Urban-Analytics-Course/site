@@ -1,0 +1,8 @@
+.ua-hero { text-align: center; padding: 4rem 1rem 2.5rem; }
+.ua-hero h1 { font-size: 2.6rem; margin: .3rem 0 1rem; line-height: 1.15; }
+.ua-kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; opacity: .7; margin: 0; }
+.ua-lead { font-size: 1.2rem; max-width: 38rem; margin: 0 auto 1.8rem; opacity: .85; }
+.ua-badge { display: inline-block; padding: .55rem 1.4rem; border-radius: 999px; font-weight: 600;
+  background: var(--pst-color-primary, #0b5ea8); color: #fff; margin: 0; }
+.ua-body { max-width: 38rem; margin: 1rem auto 4rem; text-align: center; }
+.ua-body h2 { border: 0; font-size: 1.2rem; margin-top: 2.2rem; }

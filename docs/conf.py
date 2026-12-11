@@ -17,7 +17,9 @@ release = '2027'
 extensions = ['nbsphinx']
 
 templates_path = ['_templates']
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+# Draft material from earlier course versions is kept in the repo but not built
+# until the site is released (March 2027).
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'course-info', 'final-project', 'lectures']
 
 
 
@@ -26,15 +28,15 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
 html_last_updated_fmt = "%d %B %Y"
 html_logo = "static/logo/urban-lytics.png"
+html_css_files = ["custom.css"]
 html_short_title = "UrbanAnalytics"
-html_title = ""
+html_title = "Urban Analytics and Spatial Statistics"
 
 html_theme = "sphinx_book_theme"
 
 
 html_theme_options = {
     "collapse_navigation": False,
-    'search_bar_position': 'none',
     'nosidebar': True,
     "launch_buttons": {
         "binderhub_url": "https://mybinder.org",
@@ -42,11 +44,9 @@ html_theme_options = {
     },
     "path_to_docs": "docs",
     "repository_branch": "main",
-    "repository_url": "https://github.com/Urban-gis/site",
-    "use_edit_page_button": True,
-    "use_repository_button": True,
-    'logo_only': True,
-    'display_version': False,
+    "repository_url": "https://github.com/Urban-Analytics-Course/site",
+    "use_edit_page_button": False,
+    "use_repository_button": False,
 
 
 }
